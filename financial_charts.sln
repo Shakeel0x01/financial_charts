@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "financial_charts", "QXChart_v3\QXChart_v3.vcxproj", "{5323FC21-3AC4-44E8-902F-49531BD242C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		pyd|x64 = pyd|x64
+		pyd|x86 = pyd|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+		Static Library|x64 = Static Library|x64
+		Static Library|x86 = Static Library|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Debug|x64.ActiveCfg = Debug|x64
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Debug|x64.Build.0 = Debug|x64
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Debug|x86.ActiveCfg = Debug|Win32
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Debug|x86.Build.0 = Debug|Win32
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.pyd|x64.ActiveCfg = pyd|x64
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.pyd|x64.Build.0 = pyd|x64
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.pyd|x86.ActiveCfg = pyd|Win32
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.pyd|x86.Build.0 = pyd|Win32
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Release|x64.ActiveCfg = Release|x64
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Release|x64.Build.0 = Release|x64
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Release|x86.ActiveCfg = Release|Win32
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Release|x86.Build.0 = Release|Win32
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Static Library|x64.ActiveCfg = Static Library|x64
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Static Library|x64.Build.0 = Static Library|x64
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Static Library|x86.ActiveCfg = Static Library|Win32
+		{5323FC21-3AC4-44E8-902F-49531BD242C2}.Static Library|x86.Build.0 = Static Library|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BCA37D93-5FE0-4711-81BD-1D3A6633CFBB}
+	EndGlobalSection
+EndGlobal

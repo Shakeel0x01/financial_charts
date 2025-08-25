@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="pyd|Win32">
+      <Configuration>pyd</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="pyd|x64">
+      <Configuration>pyd</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Static Library|Win32">
+      <Configuration>Static Library</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Static Library|x64">
+      <Configuration>Static Library</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{5323fc21-3ac4-44e8-902f-49531bd242c2}</ProjectGuid>
+    <RootNamespace>QXChartv3</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='pyd|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Static Library|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='pyd|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='pyd|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Static Library|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='pyd|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">
+    <TargetExt>.lib</TargetExt>
+    <TargetName>chart</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='pyd|x64'">
+    <TargetExt>.pyd</TargetExt>
+    <TargetName>chart</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='pyd|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Static Library|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>C:\Users\moham\Documents\Libs\freetype\include;C:\Qt6\6.8.2\msvc2022_64\include;C:\Users\moham\Documents\Libs\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>"C:\Qt6\6.8.2\msvc2022_64\lib\Qt6Widgets.lib";"C:\Qt6\6.8.2\msvc2022_64\lib\Qt6Gui.lib";"C:\Qt6\6.8.2\msvc2022_64\lib\Qt6OpenGL.lib";"C:\Qt6\6.8.2\msvc2022_64\lib\Qt6Core.lib";"C:\Qt6\6.8.2\msvc2022_64\lib\Qt6OpenGLWidgets.lib";"C:\Users\moham\Documents\Libs\freetype\release static\vs2015-2022\win64\freetype.lib";"C:\Users\moham\Documents\Libs\tulipindicators\build\Release\tulipindicators.lib";"C:\Users\moham\Documents\Libs\simdjson\simdjson.lib";%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\moham\Documents\Libs\freetype\include;C:\Qt\6.9.1\msvc2022_64\include;C:\Users\moham\Documents\Libs\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Widgets.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Gui.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6OpenGL.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Core.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6OpenGLWidgets.lib";"C:\Users\moham\Documents\Libs\freetype\release static\vs2015-2022\win64\freetype.lib";"C:\Users\moham\Documents\Libs\tulipindicators\build\Release\tulipindicators.lib";"C:\Users\moham\Documents\Libs\simdjson\simdjson.lib";%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='pyd|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;BINDINGS_BUILD;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\moham\Documents\Libs\freetype\include;C:\Qt\6.9.1\msvc2022_64\include;C:\Users\moham\Documents\Libs\;C:/Users/moham/Desktop/venv/include/;C:\Users\moham\Desktop\venv\Lib\site-packages\shiboken6_generator\include;C:/Users/moham/Desktop/venv/Lib/site-packages/PySide6/include;C:/Users/moham/Desktop/venv/Lib/site-packages/PySide6/include/QtOpenGLWidgets;C:/Users/moham/Desktop/venv/Lib/site-packages/PySide6/include/QtOpenGL;C:/Users/moham/Desktop/venv/Lib/site-packages/PySide6/include/QtCore;C:/Users/moham/Desktop/venv/Lib/site-packages/PySide6/include/QtGui;C:/Users/moham/Desktop/venv/Lib/site-packages/PySide6/include/QtWidgets;C:/Qt/6.9.1/msvc2022_64/include/QtWidgets;C:/Qt/6.9.1/msvc2022_64/include/QtCore;C:/Qt/6.9.1/msvc2022_64/include/QtGui;C:\Users\moham\Desktop\QXChart_v3\QXChart_v3;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/Zc:__cplusplus %(AdditionalOptions)</AdditionalOptions>
+      <MultiProcessorCompilation>true</MultiProcessorCompilation>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Widgets.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Gui.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6OpenGL.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Core.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6OpenGLWidgets.lib";"C:\Users\moham\Documents\Libs\freetype\release static\vs2015-2022\win64\freetype.lib";"C:\Users\moham\Documents\Libs\tulipindicators\build\Release\tulipindicators.lib";"C:\Users\moham\Documents\Libs\simdjson\simdjson.lib";"C:\Users\moham\Desktop\venv\libs\python312.lib";"C:\Users\moham\Desktop\venv\Lib\site-packages\PySide6\pyside6.abi3.lib";"C:\Users\moham\Desktop\venv\Lib\site-packages\shiboken6\shiboken6.abi3.lib";%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <AdditionalIncludeDirectories>C:\Users\moham\Documents\Libs\freetype\include;C:\Qt\6.9.1\msvc2022_64\include;C:\Users\moham\Documents\Libs\;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalOptions>/Zc:__cplusplus /DBINDINGS_BUILD %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <AdditionalDependencies>"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Widgets.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Gui.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6OpenGL.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6Core.lib";"C:\Qt\6.9.1\msvc2022_64\lib\Qt6OpenGLWidgets.lib";"C:\Users\moham\Documents\Libs\freetype\release static\vs2015-2022\win64\freetype.lib";"C:\Users\moham\Documents\Libs\tulipindicators\build\Release\tulipindicators.lib";"C:\Users\moham\Documents\Libs\simdjson\simdjson.lib";"C:/Users/moham/Desktop/venv/Lib/site-packages/shiboken6/shiboken6.abi3.lib";"C:/Users/moham/Desktop/venv/Lib/site-packages/PySide6/pyside6.abi3.lib";%(AdditionalDependencies)</AdditionalDependencies>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="BaseChart.cpp" />
+    <ClCompile Include="Drawings\DrawingsManager.cpp" />
+    <ClCompile Include="Drawings\ExtendedRay.cpp" />
+    <ClCompile Include="Drawings\HorizontalLine.cpp" />
+    <ClCompile Include="Drawings\Rectangle.cpp" />
+    <ClCompile Include="Drawings\TrendLine.cpp" />
+    <ClCompile Include="Drawings\VerticalLine.cpp" />
+    <ClCompile Include="indicators\Alligator.cpp" />
+    <ClCompile Include="indicators\BollingerBands.cpp" />
+    <ClCompile Include="indicators\DonchianChannel.cpp" />
+    <ClCompile Include="indicators\Envelope.cpp" />
+    <ClCompile Include="indicators\extras.cpp" />
+    <ClCompile Include="indicators\KeltnerChannel.cpp" />
+    <ClCompile Include="indicators\MovingAverage.cpp" />
+    <ClCompile Include="indicators\ParabolicSAR.cpp" />
+    <ClCompile Include="indicators\Zigzag.cpp" />
+    <ClCompile Include="main.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='pyd|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="renderer\Renderer.cpp" />
+    <ClCompile Include="renderer\Shader.cpp" />
+    <ClCompile Include="renderer\ShaderPrograms.cpp" />
+    <ClCompile Include="renderer\TextRenderer.cpp" />
+    <ClCompile Include="renderer\VertexArray.cpp" />
+    <ClCompile Include="renderer\VertexBuffer.cpp" />
+    <ClCompile Include="shiboken_wrappers\chart\basechart_wrapper.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="shiboken_wrappers\chart\candle_wrapper.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="shiboken_wrappers\chart\chart_module_wrapper.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="shiboken_wrappers\chart\szglwidget_wrapper.cpp">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClCompile>
+    <ClCompile Include="SZGLWidget.cpp" />
+    <ClCompile Include="utils.cpp" />
+    <ClCompile Include="VerticalGridTime.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="BaseChart.h" />
+    <ClInclude Include="shiboken_wrappers\bindings.h" />
+    <ClInclude Include="Drawings\Drawing.h" />
+    <ClInclude Include="Drawings\DrawingsManager.h" />
+    <ClInclude Include="Drawings\ExtendedRay.h" />
+    <ClInclude Include="Drawings\HorizontalLine.h" />
+    <ClInclude Include="Drawings\Rectangle.h" />
+    <ClInclude Include="Drawings\TrendLine.h" />
+    <ClInclude Include="Drawings\VerticalLine.h" />
+    <ClInclude Include="indicators\Alligator.h" />
+    <ClInclude Include="indicators\BollingerBands.h" />
+    <ClInclude Include="indicators\DonchianChannel.h" />
+    <ClInclude Include="indicators\Envelope.h" />
+    <ClInclude Include="indicators\extras.h" />
+    <ClInclude Include="indicators\Indicator.h" />
+    <ClInclude Include="indicators\indicators.h" />
+    <ClInclude Include="indicators\KeltnerChannel.h" />
+    <ClInclude Include="indicators\MovingAverage.h" />
+    <ClInclude Include="indicators\ParabolicSAR.h" />
+    <ClInclude Include="indicators\Zigzag.h" />
+    <ClInclude Include="libs\simdjson\simdjson.h" />
+    <ClInclude Include="libs\tulip\candles.h" />
+    <ClInclude Include="libs\tulip\indicators.h" />
+    <ClInclude Include="renderer\Renderer.h" />
+    <ClInclude Include="renderer\Shader.h" />
+    <ClInclude Include="renderer\ShaderPrograms.h" />
+    <ClInclude Include="renderer\TextRenderer.h" />
+    <ClInclude Include="renderer\VertexArray.h" />
+    <ClInclude Include="renderer\VertexBuffer.h" />
+    <ClInclude Include="renderer\VertexBufferLayout.h" />
+    <ClInclude Include="shiboken_wrappers\chart\basechart_wrapper.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="shiboken_wrappers\chart\candle_wrapper.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="shiboken_wrappers\chart\chart_python.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="shiboken_wrappers\chart\szglwidget_wrapper.h">
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Static Library|x64'">true</ExcludedFromBuild>
+      <ExcludedFromBuild Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</ExcludedFromBuild>
+    </ClInclude>
+    <ClInclude Include="structs.h" />
+    <ClInclude Include="SZGLWidget.h" />
+    <ClInclude Include="utils.h" />
+    <ClInclude Include="VerticalGridTime.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="BaseChart.moc" />
+    <None Include="SZGLWidget.moc" />
+  </ItemGroup>
+  <ItemGroup>
+    <Xml Include="shiboken_wrappers\bindings.xml" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
